@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo list</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="max-w-[750px] mx-auto pt-10">
+        <h1 class="text-center text-2xl font-bold mb-6">TODO LIST</h1>
+
+        <div class="mb-6">
+            <input id="input" class="w-[595px] h-[38px] rounded-[5px] border border-[#6C63FF] p-1" placeholder="Search note..." type="text">
+            <button id="sendBtn" class="bg-[#6C63FF] text-[#F7F7F7] w-[64px] h-[38px] rounded-[5px] text-[18px] font-bold">SEND</button>
+            <button id="themeBtn" class="bg-[#6C63FF] w-[38px] h-[38px] rounded-[5px]">🌑</button>
+        </div>
+        
+        <div id="box"></div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
